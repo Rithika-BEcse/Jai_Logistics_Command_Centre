@@ -1,0 +1,501 @@
+customer_id,company_name,industry_type,contact_person,city,state,customer_since,customer_tier
+CUST-E1C1906C,"Choudhury, Bakshi and Maharaj",Construction,Udant Dewan,Mumbai,Telangana,2022-04-14,Silver
+CUST-3F8B23AB,"Chahal, Sami and Balay",Automobile,Girik Kamdar,Ahmedabad,Haryana,2025-09-17,Silver
+CUST-995CA19C,"Bala, Issac and Saini",Construction,Saumya Mall,Lucknow,Uttar Pradesh,2021-06-20,Gold
+CUST-4C0612C9,Sami LLC,Automobile,Nachiket Kale,Ahmedabad,Tripura,2024-04-10,Gold
+CUST-13A1714D,Chanda Group,Automobile,Jagrati Padmanabhan,Pune,Punjab,2023-08-30,Platinum
+CUST-4D05AFC9,Sharaf PLC,Retail,Kritika Brar,Pune,Nagaland,2023-11-27,Platinum
+CUST-BF38D67A,"Pathak, Handa and Boase",Retail,Vedant Mann,Delhi,Assam,2023-05-24,Silver
+CUST-30E6D31D,Rai LLC,Steel,Janya Gaba,Pune,Kerala,2024-06-07,Platinum
+CUST-9BBC2B8C,Loke Ltd,Manufacturing,Onveer Walla,Chennai,Telangana,2023-06-30,Silver
+CUST-3A8F792D,Shere Group,Construction,Theodore Nair,Lucknow,Uttarakhand,2021-11-20,Platinum
+CUST-FD708923,Balay LLC,Retail,Amrita Bhatti,Hyderabad,Gujarat,2026-03-28,Gold
+CUST-623A4F95,"Murty, Kala and Tata",Retail,Tara Dhar,Jaipur,Himachal Pradesh,2022-08-07,Platinum
+CUST-92234613,Yohannan LLC,Automobile,Mohini Pathak,Kolkata,Haryana,2022-08-03,Gold
+CUST-1129C1E9,"Tak, Chand and Batta",Construction,Michael Dutta,Bangalore,Uttar Pradesh,2025-01-01,Silver
+CUST-903996A6,"Bhatt, Rajan and Raj",Retail,Zayan Apte,Bangalore,Sikkim,2022-05-21,Gold
+CUST-5856103A,"Yadav, Loke and Oak",Steel,Chaaya Saran,Delhi,Goa,2025-04-09,Gold
+CUST-CC63DBC9,Lall PLC,Retail,Yashica Cherian,Kolkata,West Bengal,2023-12-14,Silver
+CUST-40A04FDC,"Tripathi, Issac and Dua",Construction,Neel Zacharia,Hyderabad,Tripura,2025-12-03,Silver
+CUST-8484B5BA,Naik Group,Retail,Isaac Patil,Bangalore,Uttarakhand,2024-01-11,Silver
+CUST-6E9F0367,Bhardwaj and Sons,Steel,Frederick Sunder,Pune,Uttarakhand,2022-01-01,Gold
+CUST-CBB57F46,"Dass, Dave and Soman",Retail,Alka Wable,Pune,West Bengal,2025-01-04,Platinum
+CUST-1BB29BB4,Zacharia Ltd,Steel,Devika Rastogi,Lucknow,Sikkim,2024-08-03,Gold
+CUST-81C32727,Varughese-Seth,Steel,Yug Kar,Mumbai,Assam,2024-04-15,Silver
+CUST-9AE8696F,Karpe PLC,Construction,Abhimanyu Bobal,Ahmedabad,Tamil Nadu,2021-11-29,Silver
+CUST-ADEC7765,Bir Inc,Retail,Ekavir Varkey,Jaipur,Haryana,2023-10-13,Silver
+CUST-BF9C369D,"Sunder, Kala and Zacharia",E-Commerce,Urvashi Kibe,Bangalore,Uttar Pradesh,2025-06-08,Silver
+CUST-4882F84D,Gupta-Chandra,Steel,Raagini Pandya,Jaipur,Maharashtra,2024-11-28,Gold
+CUST-764BFB56,Bhagat-Chaudhari,Retail,Neha Nori,Jaipur,Uttar Pradesh,2022-05-05,Gold
+CUST-D4E308DD,Handa and Sons,E-Commerce,Logan Sami,Chennai,Goa,2023-10-13,Platinum
+CUST-E23CC42B,Krish-Borra,Manufacturing,Guneet Bedi,Ahmedabad,Rajasthan,2026-01-04,Gold
+CUST-1A72BCD9,Chander and Sons,Construction,Niharika Sunder,Hyderabad,Meghalaya,2023-03-26,Silver
+CUST-DDADC475,Bhargava-Gala,Automobile,Aarnav Ramakrishnan,Hyderabad,Himachal Pradesh,2025-04-13,Silver
+CUST-0AC8345F,Sampath-Sur,E-Commerce,Ranveer Minhas,Lucknow,Gujarat,2021-11-28,Gold
+CUST-FAEEA223,"Bhat, Murthy and Bhandari",Manufacturing,Vansha Thakkar,Kolkata,West Bengal,2025-12-06,Silver
+CUST-FFD5550C,Bhandari PLC,Retail,Quincy Biswas,Bangalore,Punjab,2021-12-28,Platinum
+CUST-EE269CB6,"Keer, Raval and Dar",Construction,Balveer Bumb,Kolkata,Maharashtra,2026-05-18,Silver
+CUST-E77E2214,"Virk, Mutti and Lal",E-Commerce,Dipta Khare,Hyderabad,Himachal Pradesh,2024-10-11,Silver
+CUST-0CFE8093,Mital Group,FMCG,Elijah Andra,Hyderabad,Manipur,2026-03-15,Gold
+CUST-E034987F,Borah PLC,E-Commerce,Yashawini Lanka,Hyderabad,Chhattisgarh,2024-05-19,Silver
+CUST-5FB4753F,Konda LLC,Steel,Nakul Sarma,Kolkata,Uttarakhand,2026-01-12,Silver
+CUST-8FD579B8,"Mittal, Wadhwa and Anand",Construction,Hemang Desai,Jaipur,Himachal Pradesh,2022-05-24,Silver
+CUST-13CF5D61,Dugal LLC,Steel,Shivansh Oza,Lucknow,Gujarat,2023-08-29,Gold
+CUST-E9542A5A,"Suresh, Krishnamurthy and Behl",Automobile,Pallavi Malhotra,Kolkata,Arunachal Pradesh,2021-06-11,Gold
+CUST-203EC1BB,De-Lala,E-Commerce,Riya Sane,Mumbai,Nagaland,2021-06-30,Silver
+CUST-7F4873E8,Borra Ltd,Construction,Balendra Pingle,Kolkata,Odisha,2026-02-10,Gold
+CUST-8599F422,Sani and Sons,Automobile,Darika Patla,Mumbai,Uttar Pradesh,2021-10-01,Silver
+CUST-1D657E89,Kade-Krish,Construction,Irya Ray,Hyderabad,Punjab,2022-09-23,Gold
+CUST-974DD14B,Gaba and Sons,Steel,Aryan Gola,Lucknow,Telangana,2024-03-28,Silver
+CUST-72804249,Kothari-Loke,Manufacturing,Hritik Raja,Delhi,West Bengal,2021-09-28,Silver
+CUST-DA360081,Kapadia-Iyengar,Retail,Inaya Mody,Mumbai,Uttarakhand,2023-05-08,Silver
+CUST-0B881FAE,Bajwa Ltd,Automobile,Mohini Narasimhan,Lucknow,Himachal Pradesh,2022-01-01,Platinum
+CUST-C022D8A1,Panchal-Upadhyay,Manufacturing,Garima Bala,Kolkata,Bihar,2023-08-20,Silver
+CUST-F316C307,Lanka Inc,Manufacturing,Radha Pai,Jaipur,Telangana,2024-01-30,Silver
+CUST-BC98CB0D,Vaidya-D’Alia,Manufacturing,Ranveer Kumar,Mumbai,Arunachal Pradesh,2025-02-13,Gold
+CUST-D2A4CE33,Venkatesh PLC,Automobile,Januja Sankar,Kolkata,Assam,2024-03-21,Gold
+CUST-32F96281,"Murthy, Dash and Mital",Automobile,Nilima Narain,Jaipur,Madhya Pradesh,2023-12-05,Gold
+CUST-D0B57189,"Datta, Handa and Salvi",Manufacturing,Owen Mitra,Hyderabad,Madhya Pradesh,2026-01-27,Gold
+CUST-092C3C05,Modi LLC,Construction,Qushi Nagy,Pune,Manipur,2025-03-03,Gold
+CUST-FD259450,Kala-Vaidya,Manufacturing,Omkaar Chad,Mumbai,Jharkhand,2025-10-18,Gold
+CUST-CF47D079,"Nayak, Chander and Keer",Manufacturing,Umang Issac,Lucknow,Chhattisgarh,2021-08-14,Silver
+CUST-2BC647EF,Konda Group,FMCG,Tamanna Sachdeva,Kolkata,Rajasthan,2026-04-23,Gold
+CUST-0F37BBFD,Rajagopalan Group,Manufacturing,Yagnesh Divan,Delhi,Rajasthan,2021-06-17,Gold
+CUST-66CE3CF6,Sandal and Sons,Manufacturing,Zarna Shetty,Chennai,Arunachal Pradesh,2026-02-25,Silver
+CUST-A6E80597,Dara Group,Retail,Ucchal Wali,Pune,Nagaland,2024-02-10,Platinum
+CUST-9D641250,Thaman-Sandhu,Manufacturing,Nathan Soman,Chennai,Manipur,2023-08-14,Gold
+CUST-FA382B6F,Malhotra PLC,Steel,William Maharaj,Delhi,Manipur,2022-01-26,Gold
+CUST-A12EE577,"Mangal, Keer and Magar",FMCG,Ekaja Zachariah,Kolkata,Assam,2022-08-03,Silver
+CUST-A050355F,Kashyap Group,Automobile,Tanish Bhatt,Ahmedabad,Maharashtra,2024-11-17,Gold
+CUST-4AE0DE64,Shukla-Sagar,Construction,Samuel Salvi,Pune,Madhya Pradesh,2026-05-19,Gold
+CUST-3EBB464C,"Bahri, Rai and Sood",Retail,Indira Misra,Bangalore,Tripura,2024-09-23,Silver
+CUST-7A71EC05,Yohannan-Kannan,Automobile,Theodore Mahajan,Chennai,Maharashtra,2025-07-17,Gold
+CUST-70DC1087,Ramachandran LLC,Automobile,Noah Sibal,Pune,Chhattisgarh,2025-12-15,Silver
+CUST-44AFF0C0,Ramesh PLC,Automobile,Fiyaz Sangha,Mumbai,Chhattisgarh,2025-05-04,Gold
+CUST-5C7C206B,Bedi LLC,Retail,Falak Kakar,Hyderabad,Manipur,2024-03-11,Silver
+CUST-C74B3308,Raghavan-Mall,Construction,Zayyan Bumb,Hyderabad,Meghalaya,2021-07-30,Gold
+CUST-04CC4DF3,"Zacharia, Ben and Palla",Construction,Ekapad Baria,Mumbai,Tripura,2021-09-04,Silver
+CUST-E950D289,Iyengar Inc,Construction,William Date,Bangalore,Meghalaya,2022-05-21,Silver
+CUST-2ABA6E60,"Kamdar, Shroff and Kunda",Automobile,Oliver Contractor,Jaipur,Tripura,2022-10-21,Platinum
+CUST-2095B8C9,Chokshi-Bal,Construction,Keya Ranganathan,Lucknow,Tamil Nadu,2023-02-06,Gold
+CUST-9332A13A,Kibe Inc,Retail,Jai Barman,Lucknow,Kerala,2025-12-11,Silver
+CUST-DBCED887,Prabhakar-Biswas,Retail,Advik Salvi,Chennai,Uttarakhand,2025-08-01,Gold
+CUST-6FDF7742,Sant LLC,FMCG,Michael Saran,Delhi,Goa,2025-11-07,Silver
+CUST-36B48070,"Madan, Yohannan and Sule",Automobile,Rajata Loyal,Kolkata,Karnataka,2023-07-02,Gold
+CUST-765F00C7,Mallick Group,Automobile,Ucchal Raghavan,Hyderabad,Karnataka,2021-08-28,Silver
+CUST-DA871830,Nair-Gopal,Automobile,Simon Pant,Mumbai,Uttar Pradesh,2023-08-11,Silver
+CUST-3D64B089,Mammen-Majumdar,Manufacturing,Zansi Halder,Ahmedabad,Assam,2023-06-19,Silver
+CUST-300620AA,"Ray, Suresh and Khosla",Manufacturing,Vritti Sem,Ahmedabad,Uttar Pradesh,2021-07-23,Silver
+CUST-B91F1601,Menon and Sons,Retail,Yagnesh Mohan,Hyderabad,Sikkim,2026-05-11,Gold
+CUST-F6201B27,Solanki-Wali,Manufacturing,Pavani Narayanan,Hyderabad,Kerala,2025-04-09,Silver
+CUST-5EC69A10,Mohan-Krishnamurthy,Steel,Jai Hans,Bangalore,Karnataka,2022-06-06,Gold
+CUST-1A0A49ED,"Wason, Goyal and Handa",Automobile,Veda Malhotra,Jaipur,Telangana,2025-11-15,Gold
+CUST-0803B839,"Mandal, Chaudhry and Hari",Retail,Utkarsh Patel,Chennai,Goa,2023-12-26,Gold
+CUST-BBF4B4F6,Walla and Sons,Retail,Chakradev Bhagat,Ahmedabad,Nagaland,2023-11-24,Silver
+CUST-0F2EA259,"Date, Swaminathan and Chauhan",Construction,Bhavani Singh,Hyderabad,Meghalaya,2025-02-27,Silver
+CUST-D27D936E,Gour-Behl,Manufacturing,Vanya Comar,Hyderabad,Uttarakhand,2021-12-20,Silver
+CUST-90B09542,Swamy-Borah,FMCG,Max Dixit,Pune,Uttar Pradesh,2026-03-14,Silver
+CUST-C67E69C7,Chada-Kothari,Automobile,Omaja Kara,Pune,Tripura,2025-11-09,Silver
+CUST-C46E1D2B,Seshadri-Savant,Automobile,Pushti Mody,Bangalore,Odisha,2021-12-04,Gold
+CUST-73596904,"Chaudhary, Johal and Kakar",Manufacturing,Finn Dugar,Chennai,Haryana,2022-11-22,Gold
+CUST-13B2EA4A,"Borde, Dugar and Agate",E-Commerce,Shravya Singhal,Hyderabad,Jharkhand,2021-09-09,Silver
+CUST-27EDE27D,Mani Ltd,Manufacturing,Sudiksha Bobal,Chennai,Sikkim,2023-05-26,Silver
+CUST-2E1BC10E,Hora-Sandal,FMCG,Umang Dixit,Delhi,Himachal Pradesh,2022-08-15,Silver
+CUST-5C594E91,Bhasin and Sons,Retail,Bhavya Sarna,Jaipur,Bihar,2025-05-26,Silver
+CUST-6F770E13,"Modi, Rau and Magar",E-Commerce,Raksha Buch,Chennai,Punjab,2021-10-01,Silver
+CUST-A74EFB57,Naidu-Krishna,Construction,Gavin Karnik,Hyderabad,Sikkim,2026-04-22,Silver
+CUST-765CD2A4,"Bail, Luthra and Baria",Retail,Upma Venkataraman,Delhi,Rajasthan,2025-03-04,Gold
+CUST-02C929AE,Golla-Sarin,Manufacturing,Gavin Singhal,Hyderabad,Kerala,2024-11-19,Gold
+CUST-5C14D034,Nagi-Cheema,Manufacturing,Forum Sabharwal,Lucknow,Tamil Nadu,2025-08-17,Silver
+CUST-681A9058,Rattan-Bansal,Steel,Gaurang Murty,Hyderabad,Himachal Pradesh,2024-02-29,Silver
+CUST-8F94BFA8,Raval PLC,Steel,Turvi Sachdev,Pune,Arunachal Pradesh,2023-01-03,Gold
+CUST-55A03E09,"Pathak, Tara and Sathe",Construction,Samar Loke,Lucknow,Nagaland,2022-07-12,Silver
+CUST-D7F35666,Sarma-Sundaram,Manufacturing,Ayush Khatri,Ahmedabad,Tamil Nadu,2022-10-05,Silver
+CUST-6345ACD2,Atwal-Reddy,Automobile,Umang Comar,Pune,Manipur,2022-05-30,Gold
+CUST-DC66FD50,"Dube, Tara and Manne",E-Commerce,Ojasvi Subramanian,Lucknow,Meghalaya,2023-06-27,Silver
+CUST-D0764062,Dhillon-Rajagopal,Automobile,Yashoda Deshpande,Bangalore,West Bengal,2022-01-02,Silver
+CUST-FD312314,Sachdeva-Oak,E-Commerce,Aarnav Mandal,Lucknow,Telangana,2023-12-14,Platinum
+CUST-3272B137,"Suri, Dixit and Sekhon",Retail,Hemani Natarajan,Mumbai,Nagaland,2026-01-13,Silver
+CUST-3AAD8F9F,Shah-Nagy,FMCG,William Rajagopal,Hyderabad,Haryana,2024-11-27,Gold
+CUST-1ED2BA68,Nadkarni Ltd,Retail,Lakshmi Raju,Bangalore,Sikkim,2022-09-15,Platinum
+CUST-2B4656B0,Bansal-Date,Construction,Harish Sarraf,Pune,Bihar,2025-11-20,Gold
+CUST-04150D76,Aurora-Dhawan,Steel,Mohammed Borde,Pune,Meghalaya,2023-09-01,Silver
+CUST-7B74F40E,Rao-Buch,FMCG,Lajita Nadig,Chennai,Rajasthan,2025-07-25,Platinum
+CUST-7652B7C3,"Banik, Biswas and Keer",FMCG,Utkarsh Chana,Pune,Maharashtra,2022-04-01,Silver
+CUST-202911FC,"Chaudhry, Sawhney and Ganesan",E-Commerce,Ayush Batra,Chennai,Karnataka,2021-11-21,Silver
+CUST-C19E5D2C,Parmer-Prasad,Retail,Madhav Konda,Delhi,Mizoram,2024-12-01,Gold
+CUST-575623D1,"Gole, Garde and Gill",FMCG,Lavanya Khosla,Mumbai,Meghalaya,2026-05-16,Gold
+CUST-BC500417,Kata Group,Automobile,Tripti Kumer,Kolkata,Sikkim,2021-06-29,Platinum
+CUST-9F5849C0,Mani-Dugar,E-Commerce,Riya Pai,Bangalore,Odisha,2023-12-16,Silver
+CUST-9B437FB4,"Samra, Krishna and Shan",FMCG,Rushil Rajagopalan,Hyderabad,West Bengal,2025-07-10,Silver
+CUST-B020DBB7,Khalsa Group,Construction,Chakrika Merchant,Hyderabad,Andhra Pradesh,2024-10-11,Gold
+CUST-619ECB64,Anand-Bawa,Construction,Bhavini Karpe,Lucknow,Punjab,2024-05-29,Platinum
+CUST-6A5E498F,Gupta PLC,E-Commerce,Laksh Chatterjee,Kolkata,Rajasthan,2021-09-30,Gold
+CUST-69D74623,Sastry-Bandi,Retail,Karan Chana,Delhi,Jharkhand,2024-03-11,Platinum
+CUST-078F821E,"Sagar, Gill and Iyer",Steel,Jasmit Wali,Chennai,Mizoram,2023-09-24,Gold
+CUST-95FE1C6A,Kurian Group,FMCG,Hamsini Contractor,Pune,Manipur,2022-01-19,Silver
+CUST-6C508032,Kara Ltd,E-Commerce,Jasmit Chana,Delhi,Uttar Pradesh,2024-10-07,Silver
+CUST-3AB18792,Lalla PLC,E-Commerce,Suhani Pillay,Kolkata,Sikkim,2023-08-23,Silver
+CUST-D63FDC0C,"Raj, Prabhu and Chokshi",E-Commerce,Urishilla Bakshi,Pune,Punjab,2026-03-10,Silver
+CUST-03BE9B33,Kant-Bhatnagar,Automobile,Chasmum Rege,Lucknow,Bihar,2022-08-08,Gold
+CUST-D6DA7050,Barad LLC,E-Commerce,Jack Chatterjee,Pune,Haryana,2025-12-26,Platinum
+CUST-0DAC9B19,Rama Group,FMCG,Oni Dubey,Delhi,Maharashtra,2022-04-03,Platinum
+CUST-954FA87D,Reddy-Mammen,FMCG,Kamala Kalla,Mumbai,Manipur,2025-03-12,Gold
+CUST-F0500B99,Patil Inc,Steel,Jagrati Bhat,Lucknow,Madhya Pradesh,2023-10-05,Gold
+CUST-6477C51A,Das Group,Construction,Simon Bail,Mumbai,Arunachal Pradesh,2024-04-01,Gold
+CUST-D7CB5F2F,Dass PLC,FMCG,Ekapad Johal,Delhi,Odisha,2023-04-01,Gold
+CUST-0C4DEAAC,Narasimhan and Sons,Steel,Aradhana Dhillon,Pune,Chhattisgarh,2026-01-03,Silver
+CUST-F88EB206,Ghosh-Choudhary,Steel,Karan Aurora,Mumbai,Kerala,2023-06-09,Gold
+CUST-911DF8F0,"Naik, Babu and Ghosh",Steel,Charles Date,Hyderabad,Telangana,2024-12-28,Silver
+CUST-3CA4537C,"Comar, Bhatt and Soni",Manufacturing,Janaki Varghese,Ahmedabad,Odisha,2022-05-04,Silver
+CUST-049746DA,Thakur-Kant,Retail,Charvi Shanker,Ahmedabad,Rajasthan,2021-09-04,Silver
+CUST-FD0A120F,Srinivas Group,Steel,Hritik Swaminathan,Chennai,Tamil Nadu,2025-03-09,Silver
+CUST-63E8672A,Buch LLC,Automobile,Dominic Date,Mumbai,Himachal Pradesh,2026-05-23,Silver
+CUST-2F2F53CA,"Nair, Raj and Wali",Steel,Sudiksha Tiwari,Hyderabad,Punjab,2025-01-26,Silver
+CUST-97B4CCB9,Contractor Ltd,Manufacturing,Qushi Seth,Hyderabad,Haryana,2024-12-06,Silver
+CUST-3BA64F51,Setty-Rastogi,Retail,Girish Munshi,Hyderabad,Maharashtra,2024-01-26,Silver
+CUST-84DC8436,"Kumer, Prasad and Dua",Steel,Ekalinga Chand,Bangalore,Uttarakhand,2022-02-20,Platinum
+CUST-D90D4396,Sankaran Inc,Steel,Kalpit Bhasin,Hyderabad,Odisha,2026-03-10,Gold
+CUST-E33AC193,"Narayan, Das and Roy",Steel,Pallavi Behl,Ahmedabad,Jharkhand,2024-01-26,Gold
+CUST-B75D3FCA,Chawla-Tripathi,Steel,Mohammed Subramaniam,Lucknow,Haryana,2022-05-02,Gold
+CUST-53460BA4,Pillai-Contractor,Automobile,Upkaar Sanghvi,Jaipur,West Bengal,2026-03-08,Gold
+CUST-8A937B46,"Bal, Loke and Balakrishnan",Steel,Anjali More,Delhi,Karnataka,2024-05-25,Gold
+CUST-3DD3DE43,Golla and Sons,Automobile,Ekaraj Dhar,Ahmedabad,Telangana,2021-09-03,Silver
+CUST-2165DF42,Wali and Sons,E-Commerce,Oni Setty,Jaipur,Karnataka,2022-10-02,Silver
+CUST-70C05663,Muni-Nair,E-Commerce,Charles Dugal,Jaipur,Goa,2021-11-01,Silver
+CUST-65141DF6,"Bumb, Magar and Savant",Automobile,Vedika Sathe,Chennai,Maharashtra,2023-09-26,Silver
+CUST-F803F50F,Vala Inc,Retail,Qushi Choudhry,Bangalore,Jharkhand,2025-07-20,Gold
+CUST-81F6083A,"Morar, Bath and Kannan",Construction,Christopher Amble,Delhi,Gujarat,2023-12-23,Gold
+CUST-5C773EB6,Devan LLC,Construction,Falak Dar,Kolkata,Andhra Pradesh,2025-08-23,Silver
+CUST-9454D385,"Sani, Gill and Dayal",Manufacturing,Victor Tella,Chennai,Nagaland,2024-06-04,Silver
+CUST-C9119FCC,Ranganathan Ltd,Retail,Rajata Bahl,Jaipur,Manipur,2022-01-27,Gold
+CUST-2CF2C2C2,Sanghvi-Ravel,Automobile,Bimala Contractor,Hyderabad,Madhya Pradesh,2021-08-03,Gold
+CUST-45F71287,Garg-Sharma,Retail,Gaurang Sarkar,Jaipur,West Bengal,2022-04-24,Silver
+CUST-BD1C39DE,Sarin PLC,Manufacturing,Farhan Randhawa,Kolkata,West Bengal,2024-01-19,Silver
+CUST-53FD76B8,"Nori, Kant and Nath",Construction,Faraj Uppal,Mumbai,Rajasthan,2022-05-20,Silver
+CUST-6E5247CA,"Uppal, Hari and Palla",Construction,Manbir Keer,Delhi,Bihar,2022-08-28,Platinum
+CUST-DFC2BB74,Hora-Ghose,Retail,Faqid Goel,Jaipur,Tripura,2025-08-13,Silver
+CUST-DE123C03,Sen-Naidu,E-Commerce,Matthew Sarraf,Mumbai,Assam,2025-05-26,Silver
+CUST-A2741094,Mitter-Maharaj,Manufacturing,Indira Tripathi,Kolkata,Assam,2024-01-20,Platinum
+CUST-4E72B667,Seth-Barad,Steel,Jyoti Mangat,Lucknow,Assam,2022-03-07,Platinum
+CUST-DBB10100,"Tripathi, Rajagopalan and Shere",Construction,Shivani Guha,Lucknow,Karnataka,2025-06-16,Gold
+CUST-F4D96BA1,"Dora, Bhatia and Seshadri",Construction,Hemal Chad,Bangalore,Mizoram,2022-11-18,Silver
+CUST-09E776E2,Kota Ltd,Manufacturing,Reva Viswanathan,Lucknow,Mizoram,2022-10-06,Silver
+CUST-7DDF602D,Pradhan-Mandal,Manufacturing,Nilima Nigam,Pune,Sikkim,2021-11-09,Platinum
+CUST-18CC9FA3,"Natt, Bhatti and Narayan",E-Commerce,Libni Mander,Ahmedabad,Himachal Pradesh,2022-09-10,Platinum
+CUST-F574BBF3,Bumb-Dhaliwal,Steel,Dayita Ramanathan,Lucknow,Chhattisgarh,2022-02-18,Platinum
+CUST-3B8CC035,Puri-Narasimhan,E-Commerce,Girik Sampath,Delhi,Mizoram,2024-06-28,Gold
+CUST-372FE5D7,Patil LLC,E-Commerce,Tanish Om,Chennai,Tripura,2025-07-19,Silver
+CUST-96B20DC0,Kara and Sons,Manufacturing,Faras Merchant,Kolkata,West Bengal,2022-04-10,Silver
+CUST-E3F408CE,"Zacharia, Vyas and Barad",Retail,Karan Puri,Mumbai,Chhattisgarh,2022-10-17,Gold
+CUST-6A150488,Gandhi Ltd,Construction,Caleb Roy,Hyderabad,Kerala,2023-06-07,Silver
+CUST-4ED04389,Mane-Sen,FMCG,William More,Kolkata,Uttar Pradesh,2025-05-27,Gold
+CUST-56FF9470,Pillai Ltd,Steel,Triya Manda,Hyderabad,Tripura,2024-08-29,Platinum
+CUST-07A74E2A,"Wable, Sahota and Edwin",Automobile,Lakshit Krishna,Bangalore,Arunachal Pradesh,2025-07-02,Gold
+CUST-77EDD2AC,Chauhan-Varty,Steel,Bhavani Chacko,Mumbai,Tripura,2022-10-11,Platinum
+CUST-9FAE6DDA,Sengupta-Varghese,E-Commerce,Rajeshri Chand,Jaipur,Haryana,2025-04-01,Silver
+CUST-D2089C49,Bala-Sachdeva,Automobile,Meghana Thakkar,Jaipur,Kerala,2023-06-02,Gold
+CUST-2D868427,Bumb-Prasad,Manufacturing,Ayaan Nagar,Jaipur,Bihar,2024-04-06,Silver
+CUST-A8B89DE4,Devan Inc,FMCG,Urmi Dewan,Delhi,Tripura,2025-05-27,Silver
+CUST-4E3A9EE1,Ahluwalia-Buch,Retail,Aahana Kale,Delhi,Uttarakhand,2022-09-07,Platinum
+CUST-D871F476,"Wable, Sampath and Choudhry",E-Commerce,Wazir Mitra,Delhi,Bihar,2021-10-26,Gold
+CUST-5D59A83D,Saini Ltd,Automobile,Dev Choudhry,Mumbai,Uttarakhand,2025-08-30,Platinum
+CUST-C0943DF0,"Wason, Babu and Varma",Construction,Maanas Manne,Jaipur,Maharashtra,2021-06-04,Gold
+CUST-560B868B,"Pandit, Khosla and Saha",Construction,Frederick Viswanathan,Chennai,Kerala,2021-12-27,Silver
+CUST-ED2BD5FF,"Tripathi, Tripathi and Bahri",FMCG,Upma Bassi,Hyderabad,Rajasthan,2024-09-13,Silver
+CUST-5F936D2B,Kulkarni-Babu,Manufacturing,Ekansh Pai,Lucknow,Haryana,2022-04-18,Silver
+CUST-CBB77398,"Natarajan, Deol and Basu",FMCG,Hamsini Gill,Ahmedabad,Uttarakhand,2025-05-13,Silver
+CUST-C38B2759,"Srinivas, Gopal and Deshmukh",Steel,Tanvi Bansal,Mumbai,Jharkhand,2023-02-16,Gold
+CUST-8AF7369D,Iyengar Inc,Steel,Dayita Varma,Bangalore,Madhya Pradesh,2026-01-12,Gold
+CUST-673CBEEB,Kulkarni-Bansal,E-Commerce,Bhavika Parikh,Jaipur,West Bengal,2021-10-26,Gold
+CUST-2E45DE20,"Narula, Mahajan and Dash",Automobile,Rajeshri Ratta,Pune,Telangana,2025-02-25,Platinum
+CUST-5BDEBD92,Nori-Grover,Manufacturing,Widisha Pillai,Chennai,Uttar Pradesh,2025-10-30,Gold
+CUST-7D694F9F,Butala-Samra,E-Commerce,Qushi Gole,Hyderabad,Nagaland,2023-11-29,Silver
+CUST-FA97FC7B,Chauhan-Buch,Steel,Chakrika Mohan,Hyderabad,Manipur,2025-01-13,Silver
+CUST-91E63E79,Sawhney LLC,Construction,Brijesh Pandit,Jaipur,Punjab,2025-02-10,Gold
+CUST-E40CEE97,Bhandari-Borde,FMCG,Januja Varghese,Bangalore,Uttar Pradesh,2022-10-10,Silver
+CUST-1BC1D810,Dhar PLC,E-Commerce,Bakhshi Date,Kolkata,Assam,2023-06-03,Gold
+CUST-FCAE6A2A,"Peri, Pathak and Rajagopal",FMCG,Mitesh Sengupta,Chennai,Kerala,2024-07-29,Gold
+CUST-9434E7B9,Bose-Devan,Construction,Mitali Murthy,Chennai,Rajasthan,2023-10-13,Gold
+CUST-F946BCB8,Comar Inc,Steel,Xalak Vasa,Jaipur,Madhya Pradesh,2026-03-11,Silver
+CUST-156F019A,Lala LLC,Automobile,Tanish Mangal,Chennai,Tamil Nadu,2025-08-04,Silver
+CUST-9C14A764,Das and Sons,Steel,Siya Gera,Jaipur,Tamil Nadu,2025-03-13,Gold
+CUST-991010B7,Nagarajan Ltd,Manufacturing,Dhruv Mannan,Delhi,Jharkhand,2022-10-02,Platinum
+CUST-F7BDBCEA,"Ghosh, Pathak and Trivedi",FMCG,Jairaj Iyer,Chennai,Uttar Pradesh,2022-08-05,Silver
+CUST-67908ED7,Tak Inc,E-Commerce,Jyoti Sibal,Pune,Uttar Pradesh,2026-02-07,Silver
+CUST-75D260C5,Chadha Inc,Construction,Mitali Srinivas,Delhi,Mizoram,2024-11-27,Silver
+CUST-D1C4ECB8,Borah-Dass,Steel,Ethan Sengupta,Lucknow,Manipur,2025-10-24,Gold
+CUST-3AA633C6,Dave-Gopal,E-Commerce,Rachita Thakkar,Jaipur,West Bengal,2021-11-19,Platinum
+CUST-C0AACDE2,Vasa and Sons,Automobile,Nitesh Edwin,Mumbai,Karnataka,2023-05-01,Gold
+CUST-86FAFFA4,Venkataraman-Mander,Manufacturing,Zashil Hegde,Ahmedabad,Rajasthan,2026-02-05,Silver
+CUST-2D30F756,Dass-Mitter,Retail,Yadavi Ganguly,Ahmedabad,Odisha,2026-05-09,Platinum
+CUST-294EE41D,Garg Ltd,Steel,Benjamin Balakrishnan,Bangalore,Assam,2021-10-19,Gold
+CUST-7CEBE12D,"Lanka, Kade and Saha",Automobile,Widisha Mann,Bangalore,Rajasthan,2023-12-25,Silver
+CUST-F902DF6E,Konda-Ravi,FMCG,Sudiksha Bora,Delhi,Tamil Nadu,2021-12-03,Platinum
+CUST-EE0ACB7A,Sarraf Group,Automobile,Ucchal Jani,Jaipur,Karnataka,2022-08-20,Silver
+CUST-84CF2200,Nagar-Pai,Construction,Kalpit Prabhakar,Kolkata,Mizoram,2026-03-10,Silver
+CUST-98030BB0,Nagar and Sons,E-Commerce,Jason Loke,Bangalore,Manipur,2023-07-10,Silver
+CUST-397264CB,Chatterjee Inc,Construction,Leena Sahota,Pune,Haryana,2022-10-09,Silver
+CUST-692EDF04,Munshi-Gupta,Steel,Wishi Varma,Pune,Manipur,2025-08-27,Silver
+CUST-E1CA211D,Tank-Bajaj,Steel,Maya Tiwari,Hyderabad,Manipur,2023-06-17,Silver
+CUST-8D9E9112,Pandit Inc,Retail,Baghyawati Talwar,Jaipur,Punjab,2025-06-01,Silver
+CUST-6913BEF6,Yadav-Anand,Construction,Raagini Desai,Kolkata,Himachal Pradesh,2024-07-10,Silver
+CUST-C368AC56,Pau-Bath,Manufacturing,Charan Hayer,Delhi,Kerala,2026-02-12,Silver
+CUST-E00A4068,Borah-Raju,Steel,Ati Dani,Ahmedabad,Chhattisgarh,2022-03-27,Silver
+CUST-47C1F82C,Prakash-Nori,Manufacturing,Maanas Issac,Mumbai,Punjab,2025-09-28,Gold
+CUST-09C46D7F,Tella-Baria,Steel,Balvan Devan,Pune,Tamil Nadu,2024-03-30,Gold
+CUST-ED413766,Venkataraman-Shan,E-Commerce,Yutika Dey,Hyderabad,Karnataka,2024-02-14,Silver
+CUST-B5B6C63F,Ramaswamy PLC,Construction,Gayathri Tripathi,Kolkata,Uttarakhand,2025-09-30,Silver
+CUST-227A6CDB,"Suri, Mistry and Soman",Automobile,Jyoti Narula,Pune,Sikkim,2022-05-06,Silver
+CUST-FCBE062B,Morar-Bala,Retail,Alka Kari,Ahmedabad,Telangana,2021-11-06,Silver
+CUST-11F95E04,"Srinivasan, Garde and Viswanathan",Manufacturing,Manbir Kibe,Hyderabad,Arunachal Pradesh,2026-04-13,Silver
+CUST-E41A1C13,"Choudhary, Halder and Bahl",Automobile,Dipta Sahota,Bangalore,Chhattisgarh,2024-12-04,Silver
+CUST-0D054F7B,"Jani, Roy and Thaker",Automobile,David Devi,Hyderabad,Mizoram,2023-03-06,Silver
+CUST-F9AD8EB2,"Nair, Sridhar and Vora",Steel,Dipta Ghose,Lucknow,Manipur,2025-12-12,Gold
+CUST-8D049C0B,Pandya-Lalla,E-Commerce,Rehaan Koshy,Pune,Himachal Pradesh,2026-02-27,Platinum
+CUST-CBE4ADE1,Kar-Mishra,Manufacturing,Sarthak Suresh,Lucknow,Karnataka,2025-06-29,Silver
+CUST-3E8D7868,Mahal-Mani,Manufacturing,Ladli Rana,Lucknow,Uttarakhand,2024-05-07,Silver
+CUST-F794B0AF,Mannan Inc,Manufacturing,Farhan Pal,Lucknow,Manipur,2023-08-05,Silver
+CUST-B5BDE9A6,"Srinivas, Kala and Jaggi",Manufacturing,Anita Devan,Pune,Bihar,2026-05-28,Platinum
+CUST-7A0FA603,Kibe Inc,FMCG,Viraj Ben,Chennai,Bihar,2024-12-05,Gold
+CUST-B0379EFB,Sodhi-Chaudhry,Manufacturing,Abdul Dugar,Ahmedabad,Maharashtra,2025-06-16,Silver
+CUST-05606BC2,Iyengar-Mani,E-Commerce,Bhavika Bhargava,Mumbai,Tripura,2022-03-04,Gold
+CUST-E32F38D2,"Kata, Warrior and Barad",Construction,Omisha Goda,Ahmedabad,Arunachal Pradesh,2024-10-15,Gold
+CUST-75B112C6,Grewal-Mann,Steel,Aditya Misra,Kolkata,Odisha,2022-04-29,Silver
+CUST-3DB7EF80,Mane-Sha,Steel,Krish Thaman,Lucknow,Manipur,2023-09-25,Platinum
+CUST-19EAAC7D,Chowdhury LLC,Automobile,Tara Kurian,Kolkata,Tamil Nadu,2022-12-30,Silver
+CUST-466C448C,Nazareth LLC,Construction,Parth Ravi,Bangalore,Uttarakhand,2025-01-18,Gold
+CUST-73423230,"Narang, Chadha and Rattan",Automobile,Qasim Dey,Hyderabad,Meghalaya,2024-03-01,Gold
+CUST-48F8DD44,Ahuja LLC,Manufacturing,Warinder Sekhon,Kolkata,Tripura,2023-09-07,Gold
+CUST-4855230D,Mittal-Apte,Steel,Jagvi Keer,Kolkata,Arunachal Pradesh,2022-06-02,Gold
+CUST-4EC00805,Mohanty-Dutta,Construction,Yadavi Mukhopadhyay,Pune,Tamil Nadu,2022-05-30,Gold
+CUST-9D20576D,"Merchant, Pillai and Kant",Retail,Kiaan Sridhar,Jaipur,Chhattisgarh,2025-04-13,Silver
+CUST-3C726F2A,"Prakash, Sagar and Sinha",Retail,Yug Bumb,Jaipur,Mizoram,2025-03-18,Silver
+CUST-49BF065F,"Pathak, Brahmbhatt and Choudhury",Automobile,Yashasvi Jain,Jaipur,Odisha,2025-12-23,Gold
+CUST-851C08B7,Gala LLC,Construction,Jackson Jha,Mumbai,Tamil Nadu,2026-05-16,Silver
+CUST-E398FA98,Chand-Uppal,Steel,Christopher Setty,Ahmedabad,Chhattisgarh,2025-10-11,Silver
+CUST-1E7577F7,Shan-Bhardwaj,Retail,Darika Bains,Hyderabad,Madhya Pradesh,2023-07-30,Gold
+CUST-CF79A8E5,Kamdar PLC,E-Commerce,Chakradev Sampath,Pune,Kerala,2021-12-15,Silver
+CUST-8B7CC4F3,"Bhasin, Biswas and Sodhi",Steel,Bhavini Rege,Ahmedabad,Goa,2022-07-25,Gold
+CUST-462C6511,"Salvi, Prasad and Raja",FMCG,Krishna Prashad,Delhi,Assam,2025-12-31,Silver
+CUST-9AAB43E8,Pall Inc,E-Commerce,Maya Wadhwa,Pune,Chhattisgarh,2023-04-22,Gold
+CUST-DC784B02,Bajaj LLC,FMCG,Panini Wali,Kolkata,Madhya Pradesh,2023-05-14,Gold
+CUST-BB873783,Sharma LLC,FMCG,Anya Gulati,Ahmedabad,Telangana,2022-05-16,Silver
+CUST-12DD79E6,Saini PLC,Construction,Wridesh Jhaveri,Hyderabad,Assam,2022-04-09,Silver
+CUST-075298F7,"Bandi, Sekhon and Bava",E-Commerce,Chaitanya Ratti,Mumbai,Manipur,2023-05-29,Silver
+CUST-6D98908D,"Kalla, Bhalla and Dey",FMCG,Vivaan Nagar,Bangalore,Odisha,2024-02-21,Silver
+CUST-603E2A2E,Mittal and Sons,Automobile,Odika Mital,Mumbai,Himachal Pradesh,2021-12-06,Platinum
+CUST-D61569FD,"Gill, Sane and Tandon",FMCG,Hemangini Raj,Chennai,Uttar Pradesh,2025-11-15,Gold
+CUST-62B8321F,Saha-Rege,FMCG,Charita Puri,Hyderabad,Goa,2025-12-27,Silver
+CUST-FBE4D129,Khosla-Kar,Steel,Maanas Sheth,Ahmedabad,Arunachal Pradesh,2026-03-13,Gold
+CUST-B4C9B7A8,Saha-Wagle,E-Commerce,Lipika Kibe,Delhi,Himachal Pradesh,2023-02-21,Gold
+CUST-47CF422D,Brar-Sengupta,FMCG,George Wason,Mumbai,Telangana,2023-01-12,Gold
+CUST-D6DC9809,Loyal Group,Manufacturing,Elijah Guha,Mumbai,Uttar Pradesh,2026-05-30,Gold
+CUST-E5425E33,"Kalla, Srinivas and Joshi",Construction,Chavvi Aurora,Chennai,Gujarat,2023-01-11,Silver
+CUST-07B0DB16,"Dalal, Srinivas and Kibe",FMCG,Mekhala Khatri,Delhi,Nagaland,2024-02-24,Silver
+CUST-DD7EA4A3,Rai-Shukla,Construction,Darika Lal,Mumbai,Kerala,2025-10-10,Gold
+CUST-E3A4BB23,Shukla-Chaudhari,Automobile,Ekaja Jani,Chennai,Kerala,2024-01-28,Gold
+CUST-50D77FB4,Bath-Kant,Steel,Amol Lal,Delhi,Nagaland,2026-05-19,Platinum
+CUST-8D3F10BE,"Sahni, Merchant and Dua",Retail,Forum Karpe,Bangalore,Madhya Pradesh,2026-04-05,Gold
+CUST-2800B6F2,Tata PLC,Steel,Aarini Suresh,Mumbai,Telangana,2025-08-02,Gold
+CUST-498BE752,Ganguly-Pandey,E-Commerce,Logan Suresh,Jaipur,Goa,2026-01-09,Silver
+CUST-383F4BF2,"Bhargava, Viswanathan and Bandi",Automobile,Chanakya Ahuja,Ahmedabad,Maharashtra,2022-08-01,Silver
+CUST-922EED45,"Kashyap, Bir and Dora",Automobile,Tejas Tiwari,Chennai,Manipur,2024-08-02,Silver
+CUST-B839053B,Subramanian Ltd,Retail,Amol Ahuja,Bangalore,Nagaland,2026-02-07,Platinum
+CUST-BD7A4831,Arora-Badal,Automobile,Bhavini Badal,Jaipur,Mizoram,2025-01-27,Gold
+CUST-E6644EA5,Chhabra Inc,Automobile,Wridesh Handa,Hyderabad,Punjab,2025-11-21,Silver
+CUST-F325FAB1,Pandya-Loke,FMCG,Farhan Prakash,Ahmedabad,Madhya Pradesh,2025-04-26,Silver
+CUST-1D91213A,"Kohli, Kara and Mital",E-Commerce,Azad Chander,Hyderabad,Madhya Pradesh,2024-08-21,Gold
+CUST-3296AE3B,Soni-Bhalla,E-Commerce,Onveer Butala,Hyderabad,Meghalaya,2025-02-07,Silver
+CUST-ACA13926,"Narula, Chandran and Wable",Steel,Victor Kakar,Mumbai,West Bengal,2026-03-26,Gold
+CUST-0C8F1099,Madan-Batra,Steel,Avni Bali,Jaipur,Goa,2024-02-02,Silver
+CUST-41B8A04B,Johal PLC,Construction,Mitali Bose,Ahmedabad,Jharkhand,2022-10-17,Gold
+CUST-F2732453,"Khosla, Ramachandran and Zachariah",Automobile,Leena Dey,Pune,Uttar Pradesh,2022-01-29,Silver
+CUST-DB7FB994,"Pal, Bera and Chaudhari",Construction,Vincent Borra,Chennai,Karnataka,2024-10-14,Gold
+CUST-C14C136F,Balan-Mahajan,Manufacturing,Vritti Kari,Kolkata,Kerala,2026-02-12,Silver
+CUST-9B2D3109,Sankaran-Grewal,E-Commerce,Frederick Merchant,Ahmedabad,Uttar Pradesh,2023-07-05,Gold
+CUST-198979A5,"Borah, Butala and Loyal",Construction,Lajita Dube,Hyderabad,Telangana,2024-09-22,Gold
+CUST-CA18B200,Patel-Chhabra,Automobile,Abdul Morar,Kolkata,Manipur,2024-06-22,Silver
+CUST-C82E60B7,Chaudry-Deo,Steel,Rachit Sankar,Mumbai,Manipur,2026-02-24,Silver
+CUST-A8D6FC83,"Vala, Reddy and Chauhan",E-Commerce,Gaurav Pandya,Chennai,Nagaland,2022-03-16,Silver
+CUST-E0CFA5F5,"Nair, Rajan and Arora",Construction,Odika Rama,Mumbai,Tripura,2022-02-18,Silver
+CUST-C6600DC2,"Kibe, Verma and Gara",Manufacturing,Omkaar Dewan,Chennai,Himachal Pradesh,2023-12-22,Silver
+CUST-59381D10,Tailor-Dhingra,Automobile,Oliver Saran,Kolkata,Himachal Pradesh,2024-12-29,Platinum
+CUST-92157434,Sule-Bose,Retail,Zayan Koshy,Pune,Telangana,2025-08-18,Silver
+CUST-4080AF33,"Hayre, Shankar and Chhabra",E-Commerce,Daksha Ahuja,Lucknow,Madhya Pradesh,2024-03-28,Gold
+CUST-45C0EAE2,"Rai, Narayan and Sarraf",FMCG,Qushi Deshpande,Mumbai,Jharkhand,2024-02-21,Gold
+CUST-64548F08,"Iyer, Srinivas and Murthy",Retail,Mitali Nagar,Ahmedabad,Jharkhand,2025-08-03,Silver
+CUST-D51B1F4E,"Kibe, Nanda and Puri",E-Commerce,Maya Patla,Mumbai,Bihar,2026-03-17,Silver
+CUST-607D2F1A,Gole Ltd,Steel,Triya Kadakia,Hyderabad,Manipur,2023-11-22,Silver
+CUST-BF421E1B,"Biswas, Rege and Tata",Retail,Chavvi Khurana,Lucknow,Himachal Pradesh,2022-09-21,Gold
+CUST-CFF2F6EC,"Sampath, Purohit and Borah",E-Commerce,Varenya Rattan,Mumbai,Nagaland,2025-09-20,Gold
+CUST-5F113C8E,"Sahota, Bansal and Parsa",Steel,Ikbal Kothari,Ahmedabad,Sikkim,2024-06-06,Silver
+CUST-BCF4CE69,Basu PLC,Construction,Garima Sani,Lucknow,Bihar,2021-07-02,Silver
+CUST-D37DF6F4,Kuruvilla and Sons,Retail,Sanaya Prasad,Lucknow,Madhya Pradesh,2025-05-08,Silver
+CUST-CEF4803A,"Tella, Dora and Pai",FMCG,Vasudha Cheema,Bangalore,Jharkhand,2024-12-13,Silver
+CUST-92A9EC75,D’Alia Ltd,Construction,Ijaya Muni,Ahmedabad,Karnataka,2025-04-14,Silver
+CUST-D3A1CB41,Verma Group,Retail,Vamakshi Chatterjee,Mumbai,Manipur,2025-04-05,Silver
+CUST-3FE9F3C4,Bhavsar-Mital,E-Commerce,Ishwar Bajaj,Ahmedabad,West Bengal,2024-04-30,Platinum
+CUST-C9D4A5BA,"Chopra, Gala and Kohli",Construction,Nathaniel Narayanan,Lucknow,Nagaland,2025-01-14,Silver
+CUST-9C609A66,Kata-Ravel,Construction,Quincy Sankaran,Lucknow,Madhya Pradesh,2021-08-29,Platinum
+CUST-CFB638CC,"Hora, Sengupta and Sanghvi",Automobile,Aayush Kala,Ahmedabad,Gujarat,2023-10-12,Silver
+CUST-86058BBB,"Bhatnagar, Chaudry and Yadav",Automobile,Jasmit Nanda,Kolkata,Gujarat,2025-04-21,Platinum
+CUST-078117C9,Lala Ltd,E-Commerce,Dhriti Rama,Delhi,Punjab,2024-10-01,Gold
+CUST-52F64597,"Comar, Pall and Pandey",Retail,Orinder Mishra,Pune,Punjab,2022-02-18,Silver
+CUST-9CF1CBC2,"Desai, Munshi and Dalal",Manufacturing,Dalaja Dada,Pune,Goa,2024-08-02,Silver
+CUST-84F12D9B,"Dhaliwal, Vaidya and Rama",Construction,Lakshit Rajagopal,Delhi,Maharashtra,2022-12-29,Gold
+CUST-DBB11035,Yogi-Ghose,E-Commerce,Vrishti Mani,Jaipur,Chhattisgarh,2023-01-02,Gold
+CUST-EE1A462D,Seshadri-Bera,Manufacturing,Aditya Sundaram,Delhi,Chhattisgarh,2023-01-27,Silver
+CUST-BD8A2717,Tiwari-Talwar,Automobile,Vyanjana Sagar,Mumbai,Tamil Nadu,2025-03-09,Silver
+CUST-EBEDA19D,Ganesh-Butala,Automobile,Thomas Master,Pune,Arunachal Pradesh,2023-10-01,Gold
+CUST-18E3F400,Yogi LLC,Steel,Tanvi Tandon,Bangalore,Nagaland,2025-10-04,Silver
+CUST-73A4AFC5,Comar LLC,Automobile,Benjamin Sastry,Hyderabad,Nagaland,2023-04-09,Gold
+CUST-5FBD9DB2,Chaudry-Kota,Manufacturing,Bachittar Sengupta,Kolkata,Himachal Pradesh,2024-05-17,Gold
+CUST-4768BEDA,Sarna Inc,E-Commerce,Shaurya Panchal,Ahmedabad,West Bengal,2025-01-20,Gold
+CUST-99232B8C,Dewan and Sons,E-Commerce,Daniel Panchal,Pune,Nagaland,2023-10-21,Gold
+CUST-46331B1E,"Yohannan, Ganguly and Naik",Steel,Bimala Loke,Delhi,West Bengal,2025-10-15,Silver
+CUST-C74ED5E2,"Chandran, Deshmukh and Sabharwal",Manufacturing,Aradhana Date,Mumbai,Tamil Nadu,2022-07-17,Gold
+CUST-8641EFC4,Dhingra Ltd,Retail,Yug Ramaswamy,Pune,Meghalaya,2022-08-15,Silver
+CUST-2FB4DA16,"Luthra, Sachdeva and Prashad",Construction,Faqid Chander,Ahmedabad,Madhya Pradesh,2025-10-18,Silver
+CUST-88D66124,"Mall, Pillay and Sha",Manufacturing,Falak Agate,Kolkata,West Bengal,2022-03-16,Gold
+CUST-7D71F38F,"Shanker, Parmar and Bhatnagar",Automobile,Tejas Sanghvi,Chennai,Uttarakhand,2023-03-20,Platinum
+CUST-506CD1AB,Loyal-Naidu,FMCG,Geetika De,Ahmedabad,Odisha,2025-07-16,Silver
+CUST-D4DBCC7E,Bava-Batra,Manufacturing,Tripti Babu,Hyderabad,Bihar,2022-10-03,Gold
+CUST-D6227481,Shan-Acharya,Steel,Samaksh Deo,Pune,Rajasthan,2023-12-24,Gold
+CUST-347B706A,Mahal Inc,Steel,Zashil Butala,Pune,Kerala,2022-10-27,Silver
+CUST-A2ED3682,Randhawa Ltd,Retail,Vivaan Sanghvi,Chennai,Rajasthan,2022-03-10,Gold
+CUST-F9B48ADD,"Chandran, Agarwal and Kala",Construction,Faras Deo,Kolkata,Odisha,2023-05-03,Silver
+CUST-1874D959,"Saxena, Andra and Anand",Steel,Jai Sami,Lucknow,Tamil Nadu,2022-07-15,Silver
+CUST-7AB696DF,Bobal-Karnik,Steel,Gaurav Chaudry,Chennai,Bihar,2024-01-29,Platinum
+CUST-F6BA4786,Mistry-Devan,Retail,Kiaan Dhar,Bangalore,Assam,2025-12-04,Silver
+CUST-B8B929AE,"Anand, Gala and Sarraf",Manufacturing,Tanay Doshi,Jaipur,Maharashtra,2025-03-05,Gold
+CUST-0D1AEBB1,Chadha Inc,Construction,Jatin Rajagopalan,Ahmedabad,Kerala,2025-01-24,Platinum
+CUST-E7C4ADB4,Dey-Kota,Construction,Frado Kothari,Delhi,Nagaland,2023-11-02,Gold
+CUST-B8999AA0,"Bala, Mitra and Jha",Manufacturing,Manya Merchant,Ahmedabad,Rajasthan,2021-11-16,Platinum
+CUST-4B11423F,Talwar Group,FMCG,Wridesh Tata,Ahmedabad,Rajasthan,2022-01-06,Silver
+CUST-51B8AA98,"Arora, Patel and Nadig",Retail,Lila Salvi,Mumbai,Kerala,2026-01-22,Silver
+CUST-80D6535C,"Gera, Sinha and Bora",E-Commerce,Ekansh Atwal,Kolkata,Himachal Pradesh,2023-04-01,Silver
+CUST-EBEEC2C7,Bhasin Group,Construction,Yachana Sagar,Lucknow,Maharashtra,2024-10-31,Platinum
+CUST-77292EAF,Yadav PLC,Construction,Arunima Chacko,Delhi,Jharkhand,2022-01-31,Platinum
+CUST-DE95C9F8,"Jani, Dugal and Yadav",E-Commerce,Mahika Bhatti,Hyderabad,Jharkhand,2025-02-18,Silver
+CUST-6BA5754A,"Khare, Bhardwaj and Konda",Retail,Radha D’Alia,Bangalore,Manipur,2021-11-17,Silver
+CUST-A3630E6B,Gill-Dar,Construction,Laksh Apte,Delhi,Goa,2025-08-20,Gold
+CUST-65E4F832,Virk-Varughese,Steel,Ojas Prabhu,Bangalore,Chhattisgarh,2023-09-13,Gold
+CUST-2229A7E0,"Dalal, Balan and Nayak",Construction,Anita Viswanathan,Mumbai,Assam,2023-08-25,Silver
+CUST-58FF0E31,"Bose, Taneja and Shah",FMCG,Christopher Tata,Jaipur,West Bengal,2026-03-27,Gold
+CUST-8F5A747A,Pillai and Sons,Retail,Harshil D’Alia,Hyderabad,Haryana,2025-09-27,Silver
+CUST-87C96AF5,Basu Inc,FMCG,Chakradhar Sodhi,Ahmedabad,Kerala,2024-09-01,Platinum
+CUST-3DDFE5A3,Gola Inc,FMCG,Udarsh Nagy,Ahmedabad,Haryana,2024-12-14,Silver
+CUST-2EFAD814,"Nagarajan, Madan and Brahmbhatt",Construction,Jagdish Thakkar,Chennai,Sikkim,2021-11-10,Gold
+CUST-C4ED824A,Kapoor PLC,Manufacturing,Nandini Biswas,Jaipur,Manipur,2023-10-25,Silver
+CUST-75D737C6,Narang-Chadha,E-Commerce,Abhiram Pillay,Jaipur,Gujarat,2023-11-22,Gold
+CUST-D518A783,"Modi, Kibe and Shetty",FMCG,Wakeeta Hayre,Pune,Telangana,2026-01-23,Silver
+CUST-7C30444C,Dora Inc,Retail,Arjun Kaul,Lucknow,Nagaland,2024-05-11,Silver
+CUST-0772437A,"Andra, Nayak and Agarwal",E-Commerce,Damyanti Chawla,Bangalore,Gujarat,2025-12-02,Gold
+CUST-4D09468B,Saini Group,Automobile,Lucky Mammen,Pune,Assam,2021-10-14,Silver
+CUST-3B5BC3C4,Venkatesh Group,E-Commerce,Tara Chad,Lucknow,Odisha,2022-03-23,Silver
+CUST-FBAE3772,"Deol, Ramesh and Borde",FMCG,Radhika De,Bangalore,Haryana,2023-11-23,Silver
+CUST-ADA7D43C,Murty-Ramaswamy,Manufacturing,Eesha Sethi,Pune,Himachal Pradesh,2023-05-26,Silver
+CUST-CB4F0183,Jain and Sons,Construction,Nachiket Cherian,Delhi,Goa,2025-03-27,Platinum
+CUST-8BF1E071,Murthy-Ray,E-Commerce,Ishita Johal,Jaipur,Manipur,2024-01-13,Gold
+CUST-1CF82F56,Lanka-Dar,Automobile,Nakul Modi,Ahmedabad,Uttarakhand,2021-10-03,Gold
+CUST-CE6C305C,Narang and Sons,E-Commerce,Yuvraj Parekh,Jaipur,Madhya Pradesh,2025-10-12,Gold
+CUST-D1A40683,Mistry LLC,Steel,Azaan Ravel,Chennai,West Bengal,2025-04-04,Gold
+CUST-1BE1D285,"Krish, Chandra and Shere",Retail,Logan Dara,Lucknow,Andhra Pradesh,2021-12-08,Gold
+CUST-A015603C,De and Sons,Steel,Kashish Chad,Pune,Odisha,2026-05-26,Silver
+CUST-913BE8FF,Borde-Bains,Automobile,Rudra Sawhney,Delhi,Uttar Pradesh,2022-07-05,Silver
+CUST-0D0BF13B,Narula Inc,Steel,Triya Bedi,Delhi,Goa,2026-04-17,Silver
+CUST-4761CFE0,Rana-Taneja,Automobile,Lavanya Sandhu,Mumbai,Goa,2024-06-03,Silver
+CUST-0D113505,Grover LLC,Construction,Sanaya Dixit,Ahmedabad,Arunachal Pradesh,2023-07-03,Silver
+CUST-9597F622,"Merchant, Tara and Sabharwal",Steel,Darsh Chahal,Kolkata,Himachal Pradesh,2024-09-01,Silver
+CUST-A8173CAF,Saini and Sons,FMCG,Anirudh Raja,Pune,Uttar Pradesh,2024-06-19,Silver
+CUST-7C5D5DAB,Sundaram-Padmanabhan,Manufacturing,Lipika Madan,Lucknow,Goa,2021-08-19,Platinum
+CUST-D0853025,Kanda-Balan,Retail,Dalbir Sodhi,Hyderabad,Mizoram,2024-06-14,Silver
+CUST-36AC0A2E,"Kaul, Dutta and Chaudhry",Automobile,Wridesh Lata,Chennai,Nagaland,2021-11-20,Gold
+CUST-9A86F55B,Rama LLC,E-Commerce,Patrick Khalsa,Bangalore,Odisha,2024-02-13,Silver
+CUST-D7EF32F5,"Parmer, Bala and Pandey",Steel,Raghav Tailor,Delhi,Nagaland,2024-01-16,Gold
+CUST-1A98B913,Swaminathan Inc,Manufacturing,Daksh Kaul,Chennai,Punjab,2023-04-10,Gold
+CUST-49186C12,Vyas Group,Automobile,Garima Jaggi,Ahmedabad,Uttar Pradesh,2022-07-10,Gold
+CUST-42949993,Goel-Naik,Construction,Anthony Divan,Hyderabad,Odisha,2022-08-14,Silver
+CUST-14A9518E,Vora LLC,E-Commerce,Kashvi Randhawa,Hyderabad,Odisha,2022-04-09,Gold
+CUST-096D686B,Mittal-Naidu,Steel,Nakul Sarkar,Hyderabad,Uttar Pradesh,2025-07-22,Gold
+CUST-5A96DFDA,"Nadig, Ghosh and Parikh",Automobile,Parth Radhakrishnan,Chennai,Jharkhand,2023-12-02,Platinum
+CUST-03B2D646,Goel Ltd,Steel,Mahika Bali,Jaipur,Goa,2024-02-13,Gold
+CUST-2BBA6014,"Kant, Chawla and Taneja",Construction,Garima Brahmbhatt,Ahmedabad,Haryana,2024-05-12,Silver
+CUST-75D3AA6E,Ganesh-Chakrabarti,Construction,Sanya Apte,Delhi,Himachal Pradesh,2023-03-13,Silver
+CUST-C9E23230,Bir LLC,E-Commerce,Hritik Agarwal,Pune,Arunachal Pradesh,2024-09-11,Silver
+CUST-1F953442,Saini-Ganesan,Manufacturing,Waida Radhakrishnan,Bangalore,Kerala,2026-01-21,Gold
+CUST-18C96D07,Chaudhuri-Srinivas,Construction,Nicholas Seth,Lucknow,Assam,2021-09-11,Platinum
+CUST-61F33FFF,Bahri-Nagar,Steel,Henry Borah,Lucknow,Karnataka,2022-11-10,Silver
+CUST-9CB44B46,Dyal-Borde,Manufacturing,Hamsini Subramanian,Kolkata,Tamil Nadu,2021-09-04,Silver
+CUST-62FD6D09,Gala-Saraf,FMCG,Chatresh Chaudhuri,Lucknow,Karnataka,2023-02-28,Gold
+CUST-242D0A28,Rout Ltd,Construction,Baghyawati Mishra,Delhi,Haryana,2022-03-25,Silver
+CUST-77ECD63D,Ramaswamy PLC,Automobile,Mitesh Bhagat,Ahmedabad,Kerala,2021-06-11,Silver
+CUST-4AF1B822,Chahal-Menon,Construction,Ryan Chatterjee,Bangalore,Andhra Pradesh,2023-03-04,Silver
+CUST-15B210BB,Manne Inc,Retail,Jack Morar,Kolkata,Uttar Pradesh,2024-10-16,Gold
+CUST-C7CE6222,Suresh-Lanka,Automobile,Lila Goyal,Lucknow,Kerala,2024-08-28,Silver
+CUST-ED310024,Grover-Sehgal,FMCG,Adya Sarraf,Ahmedabad,Manipur,2023-08-27,Gold
+CUST-8E11324C,Luthra PLC,Retail,Matthew Chatterjee,Bangalore,Assam,2024-05-03,Silver
+CUST-FA101316,"Sachdev, Karan and Bhat",Automobile,Omya Wason,Ahmedabad,Sikkim,2025-06-14,Gold
+CUST-5FE9F07F,"Keer, Soni and Mistry",Construction,Megha Banerjee,Kolkata,Mizoram,2026-04-09,Gold
+CUST-75786A9D,"Din, Dara and Sen",Manufacturing,Oliver Kakar,Mumbai,Uttar Pradesh,2023-01-19,Silver
+CUST-2304D4E8,Basak Group,Manufacturing,Radhika Jaggi,Bangalore,Uttarakhand,2022-09-02,Silver
+CUST-D237AB96,"Kuruvilla, Nagarajan and Bhavsar",E-Commerce,Lipika Ranganathan,Lucknow,Nagaland,2024-03-09,Silver
+CUST-24999024,Venkatesh-Shanker,Steel,Oni Chowdhury,Kolkata,Maharashtra,2022-09-07,Gold
+CUST-42638BD9,Chaudhry Inc,Steel,Bhavika Wason,Kolkata,Kerala,2024-11-27,Gold
+CUST-1E9B2062,Rajagopal-Sunder,Steel,Baljiwan Gera,Hyderabad,Himachal Pradesh,2024-11-02,Platinum
+CUST-4C0A9869,Ratti Inc,FMCG,Garima Khanna,Mumbai,Arunachal Pradesh,2025-06-15,Platinum
+CUST-1AD10AF3,Pradhan-Bahri,Manufacturing,Chavvi Mukhopadhyay,Delhi,Himachal Pradesh,2025-08-05,Gold
+CUST-49C5CCB9,"Chaudhari, Kari and Desai",Retail,Saanvi Nagi,Jaipur,Himachal Pradesh,2024-12-15,Silver
+CUST-04B805B9,"Chakraborty, Guha and Sathe",Manufacturing,Niharika Sundaram,Kolkata,Tripura,2025-10-21,Silver
+CUST-54F3CBEE,Bhalla-Varma,Manufacturing,Dominic Mukhopadhyay,Chennai,Tamil Nadu,2025-09-21,Platinum
+CUST-1574911F,Deshmukh-Viswanathan,FMCG,Oscar Hans,Ahmedabad,Uttarakhand,2023-02-13,Gold
+CUST-D7D67CDB,Krish Inc,Retail,Chandresh Patel,Bangalore,Tamil Nadu,2023-02-08,Gold
+CUST-8E291D3B,Pillay-Shetty,Manufacturing,Jatin Balasubramanian,Chennai,Haryana,2024-07-31,Silver
+CUST-A6F557F0,Sehgal-Goel,Construction,Inaya Padmanabhan,Jaipur,Goa,2023-08-12,Platinum
+CUST-C4950539,"Chana, Mane and Bala",Manufacturing,Chandran Gaba,Ahmedabad,West Bengal,2026-04-12,Platinum
+CUST-C59BAE47,Kant Ltd,Automobile,Samuel Luthra,Lucknow,Rajasthan,2024-11-23,Silver
+CUST-E90C5670,"Bahri, Andra and Som",E-Commerce,Oscar Anand,Pune,Haryana,2023-07-24,Silver
+CUST-75FF3D35,"Mody, Maharaj and Sampath",Construction,Ikshita Sharaf,Ahmedabad,Himachal Pradesh,2023-04-08,Gold
+CUST-68C460EC,Mittal-Verma,E-Commerce,Harsh Amble,Bangalore,Mizoram,2024-08-05,Gold
+CUST-DA1A6B19,"Mandal, Misra and Chokshi",Retail,Devansh Nayar,Mumbai,Himachal Pradesh,2024-03-06,Gold
+CUST-6ACCB084,Lal-Misra,Retail,Mason Varughese,Pune,Tripura,2023-06-16,Silver
+CUST-1EFD149E,Raval Ltd,E-Commerce,Logan Bal,Lucknow,Rajasthan,2025-08-23,Platinum
+CUST-0366D572,Lad-Sahota,Manufacturing,Lipika Banik,Lucknow,Odisha,2026-04-12,Platinum
+CUST-BFCB3A3D,Oza Ltd,Steel,Vamakshi Parmer,Hyderabad,Mizoram,2023-12-19,Silver
+CUST-BEE1D60E,Golla LLC,E-Commerce,Urishilla Dave,Delhi,Telangana,2023-08-12,Silver
+CUST-79F6BEC7,"Goswami, Nayak and Chakraborty",Construction,Isha Kapoor,Chennai,Telangana,2024-01-10,Silver
+CUST-1391BBC4,Narula-Prabhu,Retail,Chaitaly Sheth,Lucknow,West Bengal,2022-05-31,Silver
+CUST-3FF974E4,Bera-Bobal,Automobile,Robert Tella,Lucknow,Bihar,2024-08-28,Silver
+CUST-AA34D92C,"Misra, Sachdev and Bhagat",Steel,Laksh Iyer,Chennai,Karnataka,2024-11-22,Gold
+CUST-903E01D7,"Shankar, Dhar and Mutti",Automobile,Faris Sura,Pune,Karnataka,2022-12-01,Silver
+CUST-F5F53A16,Bhardwaj-Agrawal,E-Commerce,Anusha Kadakia,Jaipur,Tripura,2022-11-05,Silver
+CUST-2F6862E2,"Dutt, Suri and Chakrabarti",FMCG,Radha Sanghvi,Delhi,Madhya Pradesh,2025-01-22,Platinum
+CUST-1EE8B473,Rajagopal-Agrawal,Manufacturing,Ryan Prakash,Ahmedabad,Andhra Pradesh,2024-02-26,Gold
+CUST-23C91002,"Halder, Badami and Agrawal",Retail,Upkaar Padmanabhan,Jaipur,Jharkhand,2022-07-05,Platinum
+CUST-4D1199F2,Rajagopal PLC,Steel,Oliver Bhattacharyya,Lucknow,Uttarakhand,2021-10-20,Silver
+CUST-5B0F76FF,Mannan-Shah,Manufacturing,Radha Desai,Delhi,Karnataka,2025-07-31,Silver
+CUST-0BE879DB,Guha-Gala,Steel,Anirudh Kari,Ahmedabad,Haryana,2022-07-12,Gold
+CUST-D501783E,Bains PLC,FMCG,Jatin Peri,Ahmedabad,Tamil Nadu,2021-09-24,Silver
+CUST-A0E7C038,Kumer-Warrior,Steel,Chanakya Chokshi,Bangalore,Rajasthan,2021-07-31,Platinum
+CUST-3C3818C3,D’Alia Group,Retail,Lajita Dasgupta,Delhi,Nagaland,2023-07-25,Silver
+CUST-29D2F9F7,Dua-Jha,Steel,Charvi Salvi,Ahmedabad,Sikkim,2022-04-09,Silver
+CUST-18CA5897,"Venkatesh, Madan and Devan",FMCG,Henry Vaidya,Hyderabad,Telangana,2022-05-31,Silver
+CUST-90BB6CE1,Comar-Cherian,Steel,Rushil Iyengar,Ahmedabad,Tripura,2023-08-26,Silver
+CUST-D5E6AFCD,"Jaggi, Parmar and Rout",E-Commerce,Naveen Baral,Chennai,Nagaland,2025-08-20,Silver
+CUST-928A5385,Srivastava LLC,Automobile,Aarnav Arya,Ahmedabad,Sikkim,2022-03-03,Gold
+CUST-B3B18682,Tak and Sons,Automobile,Yasti Borde,Jaipur,Telangana,2022-04-10,Gold
+CUST-E5776CF8,Kashyap-Shan,E-Commerce,Aishani Shetty,Jaipur,Arunachal Pradesh,2022-04-06,Silver
+CUST-8DF95570,Baral LLC,Retail,Dhriti Sandhu,Pune,Telangana,2022-05-26,Gold
+CUST-F78CDE90,Bath Inc,E-Commerce,Onkar Narasimhan,Lucknow,Kerala,2025-02-18,Gold
+CUST-E4372926,"Loyal, Chander and Pradhan",Construction,Qadim Comar,Kolkata,Madhya Pradesh,2024-10-25,Platinum
+CUST-5611F9F4,Magar-Rajan,Automobile,Oviya Ganesan,Delhi,Bihar,2022-07-16,Silver
+CUST-911E3818,"Bhargava, Dutta and Chawla",Construction,Vasudha Sarma,Bangalore,Goa,2024-08-22,Silver
+CUST-D5CB1C7B,Balakrishnan-De,FMCG,Vinaya Chowdhury,Kolkata,Maharashtra,2025-02-28,Gold
+CUST-B2C253F2,Bhatnagar LLC,E-Commerce,Advik Vohra,Chennai,Tripura,2026-04-26,Silver
+CUST-A0D97808,"Kapur, Nigam and Venkataraman",Construction,Rachita Kothari,Bangalore,Meghalaya,2024-05-09,Silver
+CUST-BEBE6126,"Rajan, Dixit and Bhagat",E-Commerce,Naksh Tiwari,Hyderabad,West Bengal,2025-05-28,Platinum
+CUST-14A2BEF0,Gandhi-Borde,Automobile,Ekani Khosla,Kolkata,Karnataka,2023-10-12,Silver
+CUST-FF5E2323,Tripathi and Sons,Steel,Neha Keer,Delhi,Assam,2025-04-26,Platinum
+CUST-F3478E66,Sem-Chakrabarti,Retail,Sanya Mutti,Mumbai,Bihar,2025-08-23,Silver
+CUST-B78B1FAC,"Badami, Chauhan and Raval",Steel,Balendra Acharya,Mumbai,Uttarakhand,2022-03-09,Gold

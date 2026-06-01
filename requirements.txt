@@ -1,0 +1,6 @@
+pandas==2.2.2
+numpy==1.26.4
+Faker==25.0.0
+streamlit
+plotly
+scikit-learn
